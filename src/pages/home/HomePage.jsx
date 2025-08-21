@@ -3,6 +3,7 @@ import Navbar from "../../components/Navbar";
 import {baseUrl} from "../../constant";
 import ProductCard from "../../components/ProductCard";
 import {useNavigate} from "react-router";
+import toast from "react-hot-toast";
 
 const HomePage = () => {
   const [search, setSearch] = useState("");
